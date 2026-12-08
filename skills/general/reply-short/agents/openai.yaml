@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reply short"
+  short_description: "Brief replies with the key points and actions"
+  default_prompt: "Use $reply-short to shorten the previous answer to its key points and actions."

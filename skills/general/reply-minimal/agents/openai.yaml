@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reply minimal"
+  short_description: "Direct answers with only essential detail"
+  default_prompt: "Use $reply-minimal to give only the direct answer or essential next actions."

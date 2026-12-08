@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create UAT"
+  short_description: "Create UAT workbooks with versioned triage evidence"
+  default_prompt: "Use $create-uat to create a complete UAT workbook for this project from its code, context, URLs, and supplied visuals, and preserve its exact test contract for later Applause triage."

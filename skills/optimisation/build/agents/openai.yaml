@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build"
+  short_description: "Build from brief, Asana and Figma with milestone commits"
+  default_prompt: "Use $build to implement this prepared project from its brief, Asana discussion and Figma design, validating the result and committing at meaningful milestones."

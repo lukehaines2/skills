@@ -1,0 +1,6 @@
+interface:
+  display_name: "Restate"
+  short_description: "Restate goals and the problem"
+  default_prompt: "Use /restate to restate my goals and the problem I am trying to solve. In Codex this is the same skill as $restate."
+policy:
+  allow_implicit_invocation: false

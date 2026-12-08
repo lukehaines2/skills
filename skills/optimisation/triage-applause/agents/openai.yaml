@@ -1,0 +1,4 @@
+interface:
+  display_name: "Triage Applause"
+  short_description: "Triage GitHub reports in numbered cycle dashboards"
+  default_prompt: "Use $triage-applause to fetch this project’s Applause reports from GitHub, match the issued UAT, and prepare the numbered cycle dashboard for review."

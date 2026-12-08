@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reply medium"
+  short_description: "Balanced replies with clear actions and useful detail"
+  default_prompt: "Use $reply-medium to rewrite the previous answer with clear actions and enough explanation to use them."

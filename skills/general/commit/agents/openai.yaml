@@ -1,0 +1,7 @@
+interface:
+  display_name: "Commit this thread"
+  short_description: "Commit only the files this thread changed"
+  default_prompt: "Use $commit to commit only the files this thread changed."
+
+policy:
+  allow_implicit_invocation: false

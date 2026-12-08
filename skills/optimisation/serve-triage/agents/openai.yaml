@@ -1,0 +1,6 @@
+interface:
+  display_name: "Serve triage"
+  short_description: "Open the live Applause triage dashboard"
+  default_prompt: "Use /serve-triage to serve the live triage dashboard in this app's browser. In Codex this is the same skill as $serve-triage."
+policy:
+  allow_implicit_invocation: false

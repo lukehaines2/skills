@@ -1,0 +1,4 @@
+interface:
+  display_name: "GH Rename"
+  short_description: "Convert experiment titles into GitHub-friendly names"
+  default_prompt: "Use $gh-rename to shorten this title and apply my OPTI naming convention."

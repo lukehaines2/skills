@@ -1,0 +1,6 @@
+interface:
+  display_name: "ELI5"
+  short_description: "Simple, concise replies; go deeper when asked"
+  default_prompt: "Use $eli5 for concise, simple explanations in this chat; go deeper if I ask."
+policy:
+  allow_implicit_invocation: false
