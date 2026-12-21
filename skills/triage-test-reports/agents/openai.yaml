@@ -1,0 +1,4 @@
+interface:
+  display_name: "Triage test reports"
+  short_description: "Triage GitHub reports in numbered cycle dashboards"
+  default_prompt: "Use $triage-test-reports to fetch this project’s tester reports from GitHub, match the issued UAT, and prepare the numbered cycle dashboard for review."

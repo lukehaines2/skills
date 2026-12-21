@@ -1,0 +1,4 @@
+interface:
+  display_name: "Send for review"
+  short_description: "Send a project review handoff in the fixed Teams layout"
+  default_prompt: "Use $send-for-review to send the current project for review with its preview links, Figma link and screenshot."

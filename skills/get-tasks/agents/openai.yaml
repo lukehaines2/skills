@@ -1,0 +1,4 @@
+interface:
+  display_name: "Get Tasks"
+  short_description: "Resume weekly tasks or refresh Teams and Outlook asks"
+  default_prompt: "Use $get-tasks. Default to the most recent Monday through today. Find and read the matching weekly Apple Note first, then resume its saved statuses and priority order across chats. Update that same note for tracking edits. Retrieve fresh Teams/Outlook messages and Asana evidence only for an initial extraction or explicit live refresh; preserve user completion overrides."

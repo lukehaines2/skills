@@ -1,0 +1,4 @@
+interface:
+  display_name: "Director-level edit"
+  short_description: "Concise commercial writing with useful judgement"
+  default_prompt: "Use $director-level-edit to refine this draft with concise, commercially focused wording while preserving my voice."
