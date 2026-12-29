@@ -17,6 +17,7 @@ Agent skills I use to take work from brief to tested release, with evidence at e
 | Skill | Use it for |
 | --- | --- |
 | [build](skills/build) | Implement an experiment and validate its deployed preview. |
+| [move-left](skills/move-left) | Fix a bug and prove the regression check fails without the fix. |
 | [create-uat](skills/create-uat) | Build a tester-ready UAT workbook and handoff manifest. |
 | [triage-test-reports](skills/triage-test-reports) | Match incoming tester reports to issued UAT and triage findings. |
 | [serve-triage](skills/serve-triage) | Open the live triage dashboard. |

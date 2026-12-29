@@ -1,0 +1,4 @@
+interface:
+  display_name: "Move left"
+  short_description: "Fix a bug and prove an earlier check catches it"
+  default_prompt: "$move-left Fix this and shift left. What could have caught this before I did? Add that, and show me that it fails without your fix."
